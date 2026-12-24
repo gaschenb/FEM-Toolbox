@@ -15,7 +15,7 @@ Homepage = "https://github.com/gaschenb/FEM-Toolbox"
 Repository = "https://github.com/gaschenb/FEM-Toolbox"
 
 [project.optional-dependencies]
-gui = ["PyQt5>=5.15"]
+gui = ["PyQt5>=5.15,!=5.15.12"]
 
 [project.scripts]
 fem-toolbox = "femtoolbox.cli:main"
